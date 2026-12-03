@@ -1,2 +1,1 @@
-# rafiqak
-رفيقك اليومي — Rafiqak Daily Companion app downloads
+صفحة تنزيل تطبيق رفيقك اليومي — حمّل أحدث نسخة من قسم الإصدارات Releases
